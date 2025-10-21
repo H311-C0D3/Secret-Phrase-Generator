@@ -72,4 +72,4 @@ MIT License - See LICENSE file for details
 
 ---
 
-*Built with ❤️ for educational purposes | School Project 2025*
+*Built with ❤️ for educational purposes 
